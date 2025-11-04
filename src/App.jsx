@@ -1,7 +1,7 @@
 
 import './App.css'
 
-import { FaFacebook, FaTwitter, FaInstagram } from "react-icons/fa";
+import { FaFacebook,FaGithub, FaYoutube } from "react-icons/fa";
 
 function App() {
   return (
@@ -26,16 +26,16 @@ function App() {
             <FaFacebook />
           </a>
           <a
-            href="#"
+            href="https://github.com/Gerogalem"
             className="text-sky-500 hover:text-sky-700 transition-colors"
           >
-            <FaTwitter />
+            <FaGithub />
           </a>
           <a
-            href="#"
+            href="https://www.youtube.com/channel/UC45heY5akBHOuLAJqCIOOxQ"
             className="text-pink-600 hover:text-pink-800 transition-colors"
           >
-            <FaInstagram />
+            <FaYoutube />
           </a>
         </div>
       </div>
